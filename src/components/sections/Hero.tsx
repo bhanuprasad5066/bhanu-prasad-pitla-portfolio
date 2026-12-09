@@ -16,7 +16,7 @@ const fadeUp: Variants = {
 export default function Hero() {
   return (
     <section id="home" className="relative flex min-h-[92vh] items-center overflow-hidden pb-16 pt-32 sm:pt-36">
-      <div className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_76%_34%,rgba(62,213,183,0.11),transparent_35%),radial-gradient(ellipse_at_20%_82%,rgba(55,112,198,0.1),transparent_38%)]" />
+      <div className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_76%_34%,rgba(217,154,80,0.14),transparent_35%),radial-gradient(ellipse_at_20%_82%,rgba(120,69,47,0.07),transparent_38%)]" />
 
       <div className="mx-auto grid w-full max-w-6xl items-center gap-14 px-6 lg:grid-cols-[1.35fr_0.65fr]">
         <div>
@@ -25,7 +25,7 @@ export default function Hero() {
             variants={fadeUp}
             initial="hidden"
             animate="visible"
-            className="mb-5 inline-flex items-center gap-2 rounded-full border border-electric-400/20 bg-electric-400/[0.08] px-3.5 py-2 font-mono text-xs font-medium tracking-wide text-electric-300"
+            className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#D2BBA9] bg-[#D99A50]/10 px-3.5 py-2 font-mono text-xs font-medium tracking-wide text-electric-500"
           >
             <span className="h-1.5 w-1.5 rounded-full bg-electric-300" aria-hidden="true" />
             {profile.headline}
@@ -55,7 +55,7 @@ export default function Hero() {
             variants={fadeUp}
             initial="hidden"
             animate="visible"
-            className="mt-3 max-w-2xl text-lg leading-relaxed text-electric-300 sm:text-xl"
+            className="mt-3 max-w-2xl text-lg leading-relaxed text-electric-500 sm:text-xl"
           >
             {profile.tagline}
           </motion.p>
@@ -112,8 +112,8 @@ export default function Hero() {
           className="mx-auto w-full max-w-[360px]"
         >
           <div className="relative">
-            <div className="absolute -inset-4 rounded-[2rem] bg-gradient-to-br from-electric-400/20 via-transparent to-blue-500/10 blur-2xl" />
-            <div className="glass relative overflow-hidden rounded-2xl p-2 shadow-2xl shadow-black/30">
+            <div className="absolute -inset-4 rounded-[2rem] bg-gradient-to-br from-electric-300/25 via-transparent to-electric-500/10 blur-2xl" />
+            <div className="glass relative overflow-hidden rounded-2xl p-2 shadow-xl shadow-[#2C2420]/10">
               <div className="flex aspect-[4/4.5] items-center justify-center overflow-hidden rounded-xl bg-navy-900">
                 {profile.photo ? (
                   <img
@@ -129,12 +129,12 @@ export default function Hero() {
                   </span>
                 )}
               </div>
-              <div className="absolute bottom-5 left-5 right-5 flex items-center justify-between rounded-xl border border-white/10 bg-navy-950/85 px-4 py-3 backdrop-blur-md">
+              <div className="absolute bottom-5 left-5 right-5 flex items-center justify-between rounded-xl border border-[#E5DED6] bg-[#FFFEFC]/90 px-4 py-3 backdrop-blur-md">
                 <div>
                   <p className="text-sm font-semibold text-slate-100">Quality in every release</p>
                   <p className="mt-0.5 text-xs text-slate-400">Manual QA · Automation · API validation</p>
                 </div>
-                <span className="h-2.5 w-2.5 rounded-full bg-electric-300 shadow-[0_0_14px_rgba(62,213,183,0.65)]" aria-hidden="true" />
+                <span className="h-2.5 w-2.5 rounded-full bg-electric-300 shadow-[0_0_14px_rgba(217,154,80,0.55)]" aria-hidden="true" />
               </div>
             </div>
           </div>

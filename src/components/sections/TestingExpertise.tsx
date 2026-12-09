@@ -40,12 +40,12 @@ export default function TestingExpertise() {
               <Reveal key={area.title} delay={(index % 5) * 0.05} className="h-full">
                 <GlassCard className="h-full p-5 transition-all duration-200 hover:-translate-y-1 hover:border-electric-300/25">
                   <div className="flex items-center justify-between gap-3">
-                    <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] text-electric-300">
+                    <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-[#E5DED6] bg-navy-800 text-electric-500">
                       <Icon className="h-5 w-5" aria-hidden="true" />
                     </span>
                     <span className={handsOn
-                      ? 'rounded-full border border-emerald-300/20 bg-emerald-300/[0.08] px-2.5 py-1 text-[10px] font-medium text-emerald-200'
-                      : 'rounded-full border border-blue-300/20 bg-blue-300/[0.08] px-2.5 py-1 text-[10px] font-medium text-blue-200'}>
+                      ? 'rounded-full border border-cyan-300/35 bg-cyan-300/10 px-2.5 py-1 text-[10px] font-medium text-cyan-500'
+                      : 'rounded-full border border-electric-400/25 bg-electric-300/10 px-2.5 py-1 text-[10px] font-medium text-electric-600'}>
                       {handsOn ? 'Hands-on' : 'Developing'}
                     </span>
                   </div>
@@ -58,8 +58,8 @@ export default function TestingExpertise() {
           })}
         </div>
         <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-xs text-slate-500" aria-label="Expertise legend">
-          <span className="inline-flex items-center gap-2"><span className="h-2 w-2 rounded-full bg-emerald-300" aria-hidden="true" />Hands-on experience</span>
-          <span className="inline-flex items-center gap-2"><span className="h-2 w-2 rounded-full bg-blue-300" aria-hidden="true" />Currently developing</span>
+          <span className="inline-flex items-center gap-2"><span className="h-2 w-2 rounded-full bg-cyan-500" aria-hidden="true" />Hands-on experience</span>
+          <span className="inline-flex items-center gap-2"><span className="h-2 w-2 rounded-full bg-electric-300" aria-hidden="true" />Currently developing</span>
         </div>
       </div>
     </section>

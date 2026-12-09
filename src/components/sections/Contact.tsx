@@ -11,7 +11,7 @@ export default function Contact() {
       <div className="mx-auto max-w-6xl px-6">
         <Reveal>
           <div className="mx-auto mb-16 max-w-2xl text-center">
-            <p className="mb-3 font-mono text-xs font-medium uppercase tracking-[0.16em] text-electric-300">Contact</p>
+            <p className="mb-3 font-mono text-xs font-medium uppercase tracking-[0.16em] text-electric-500">Contact</p>
             <h2 className="text-3xl font-semibold leading-[1.2] text-slate-100 sm:text-4xl">
               Let&apos;s talk about <span className="text-gradient">software quality.</span>
             </h2>
@@ -28,7 +28,7 @@ export default function Contact() {
                 <p className="text-xs uppercase tracking-wider text-slate-500">Email</p>
                 <a
                   href={`mailto:${profile.email}`}
-                  className="mt-2 flex items-center gap-3 break-all text-base font-medium text-slate-100 transition-colors hover:text-electric-300"
+                  className="mt-2 flex items-center gap-3 break-all text-base font-medium text-slate-100 transition-colors hover:text-electric-500"
                 >
                   <Mail className="h-5 w-5 shrink-0 text-electric-300" aria-hidden="true" />
                   {profile.email}

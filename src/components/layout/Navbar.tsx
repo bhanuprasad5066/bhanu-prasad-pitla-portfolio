@@ -37,8 +37,8 @@ export default function Navbar() {
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${
         scrolled || open
-          ? 'border-b border-white/10 bg-navy-950/95 shadow-lg shadow-black/20 backdrop-blur-xl'
-          : 'border-b border-white/[0.06] bg-navy-950/85 backdrop-blur-xl'
+          ? 'border-b border-[#E5DED6] bg-navy-950/95 shadow-sm shadow-[#2C2420]/5'
+          : 'border-b border-[#E5DED6] bg-navy-950/95'
       }`}
     >
       <nav className="mx-auto flex h-20 max-w-6xl items-center justify-between px-6" aria-label="Primary">
@@ -56,7 +56,7 @@ export default function Navbar() {
                   href={item.href}
                   aria-current={isActive ? 'true' : undefined}
                   className={`relative rounded-full px-3 py-2 font-dm text-sm transition-colors duration-200 ${
-                    isActive ? 'text-electric-300' : 'text-slate-400 hover:text-slate-100'
+                    isActive ? 'text-electric-500' : 'text-slate-400 hover:text-slate-100'
                   }`}
                 >
                   {item.label}
@@ -99,7 +99,7 @@ export default function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -12 }}
             transition={{ duration: 0.25, ease: 'easeOut' }}
-            className="border-t border-white/10 bg-navy-950 xl:hidden"
+            className="border-t border-[#E5DED6] bg-navy-950 xl:hidden"
           >
             <ul className="mx-auto flex max-w-6xl flex-col gap-1 px-6 py-4">
               {navItems.map((item) => {
@@ -125,7 +125,7 @@ export default function Navbar() {
                 <a
                   href="#contact"
                   onClick={closeMenu}
-                  className="mt-2 block rounded-lg bg-electric-500 px-4 py-3 text-center font-dm text-sm font-medium text-navy-950 transition-colors hover:bg-electric-400"
+                  className="mt-2 block rounded-lg bg-electric-500 px-4 py-3 text-center font-dm text-sm font-medium text-[#FFFEFC] transition-colors hover:bg-electric-600"
                 >
                   Let&apos;s Connect
                 </a>

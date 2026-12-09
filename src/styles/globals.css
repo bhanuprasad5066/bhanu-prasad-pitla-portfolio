@@ -24,11 +24,11 @@
   }
 
   ::selection {
-    @apply bg-electric-300/30 text-slate-100;
+    @apply bg-[#D99A50]/35 text-[#2C2420];
   }
 
   :focus-visible {
-    @apply outline-none ring-2 ring-electric-300 ring-offset-2 ring-offset-navy-950;
+    @apply outline-none ring-2 ring-[#78452F] ring-offset-2 ring-offset-navy-950;
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -40,11 +40,11 @@
 
 @layer components {
   .glass {
-    @apply border border-white/10 bg-white/[0.04] backdrop-blur-xl;
+    @apply border border-[#E5DED6] bg-[#FFFEFC];
   }
 
   .text-gradient {
-    @apply bg-gradient-to-r from-electric-300 via-cyan-200 to-blue-300 bg-clip-text text-transparent;
+    @apply text-electric-500;
   }
 
   .project-details summary::-webkit-details-marker {

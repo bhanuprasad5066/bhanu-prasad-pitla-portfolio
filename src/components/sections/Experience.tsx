@@ -15,7 +15,7 @@ export default function Experience() {
             description="Manual QA and application validation across a production contract and a focused testing internship."
           />
         </Reveal>
-        <ol className="relative mx-auto max-w-4xl border-l border-white/10 pl-6 sm:pl-10">
+        <ol className="relative mx-auto max-w-4xl border-l border-[#E5DED6] pl-6 sm:pl-10">
           {experience.map((item, index) => (
             <li key={item.company} className="relative pb-8 last:pb-0">
               <Reveal delay={index * 0.08}>

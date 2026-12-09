@@ -20,7 +20,7 @@ export default function SocialLinks({ className = '', iconClassName = 'h-5 w-5' 
             target="_blank"
             rel="noopener noreferrer"
             aria-label={label}
-            className="glass flex h-11 w-11 items-center justify-center rounded-lg text-slate-300 transition-colors duration-200 hover:border-electric-300/30 hover:text-electric-300"
+            className="glass flex h-11 w-11 items-center justify-center rounded-lg text-slate-300 transition-colors duration-200 hover:border-[#D2BBA9] hover:text-electric-500"
           >
             <Icon className={iconClassName} aria-hidden="true" />
           </a>

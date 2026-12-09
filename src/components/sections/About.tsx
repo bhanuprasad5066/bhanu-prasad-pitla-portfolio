@@ -25,7 +25,7 @@ export default function About() {
                 ))}
               </div>
               <div className="mt-8 rounded-xl border border-electric-300/15 bg-electric-300/[0.06] p-5">
-                <div className="flex items-center gap-2 text-sm font-semibold text-electric-300">
+                <div className="flex items-center gap-2 text-sm font-semibold text-electric-500">
                   <Target className="h-4 w-4" aria-hidden="true" />
                   Career objective
                 </div>
@@ -48,7 +48,7 @@ export default function About() {
                   </div>
                 ))}
               </dl>
-              <a href="#experience" className="mt-7 inline-flex items-center gap-2 text-sm font-medium text-electric-300 hover:text-electric-200">
+              <a href="#experience" className="mt-7 inline-flex items-center gap-2 text-sm font-medium text-electric-500 hover:text-electric-600">
                 View experience <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
               </a>
             </GlassCard>

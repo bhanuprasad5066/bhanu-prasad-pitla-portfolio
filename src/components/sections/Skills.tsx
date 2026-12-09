@@ -34,7 +34,7 @@ export default function Skills() {
               <Reveal key={group.title} delay={(index % 3) * 0.06} className="h-full">
                 <GlassCard className="h-full p-6 transition-colors hover:border-electric-300/25 sm:p-7">
                   <div className="mb-5 flex items-start gap-3">
-                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-electric-300/15 bg-electric-300/[0.08] text-electric-300">
+                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#D2BBA9] bg-[#D99A50]/10 text-electric-500">
                       <Icon className="h-5 w-5" aria-hidden="true" />
                     </span>
                     <div>
@@ -44,7 +44,7 @@ export default function Skills() {
                   </div>
                   <ul className="flex flex-wrap gap-2">
                     {group.skills.map((skill) => (
-                      <li key={skill} className="rounded-md border border-white/[0.08] bg-navy-900 px-2.5 py-1.5 text-xs leading-snug text-slate-300">
+                      <li key={skill} className="rounded-md border border-[#E5DED6] bg-navy-900 px-2.5 py-1.5 text-xs leading-snug text-slate-300">
                         {skill}
                       </li>
                     ))}

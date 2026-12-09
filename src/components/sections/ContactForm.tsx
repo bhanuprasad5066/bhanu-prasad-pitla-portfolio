@@ -48,8 +48,8 @@ export default function ContactForm() {
   };
 
   const inputClass = (field: keyof FormValues) =>
-    `w-full rounded-lg border bg-navy-900 px-4 py-3 text-sm text-slate-100 placeholder:text-slate-500 transition-colors duration-200 focus:border-electric-300/60 focus:outline-none focus:ring-2 focus:ring-electric-300/20 ${
-      errors[field] ? 'border-rose-400' : 'border-white/10'
+    `w-full rounded-lg border bg-[#FFFEFC] px-4 py-3 text-sm text-slate-100 placeholder:text-slate-400 transition-colors duration-200 focus:border-cyan-400/60 focus:outline-none focus:ring-2 focus:ring-cyan-400/20 ${
+      errors[field] ? 'border-[#A33F34]' : 'border-[#E5DED6]'
     }`;
 
   return (
@@ -105,7 +105,7 @@ export default function ContactForm() {
         </p>
         <button
           type="submit"
-          className="group inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-electric-400 px-6 py-3 font-dm text-sm font-semibold text-navy-950 transition-colors duration-200 hover:bg-electric-300 active:scale-[0.98]"
+          className="group inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-electric-500 px-6 py-3 font-dm text-sm font-medium text-[#FFFEFC] shadow-sm shadow-[#2C2420]/10 transition-colors duration-200 hover:bg-electric-600 active:scale-[0.98]"
         >
           Send Message
           <Send className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5" aria-hidden="true" />
@@ -113,7 +113,7 @@ export default function ContactForm() {
       </div>
 
       {submitted && (
-        <p role="status" className="flex items-center gap-2 rounded-xl border border-emerald-300/20 bg-emerald-300/[0.06] px-4 py-3 text-sm text-emerald-200">
+        <p role="status" className="flex items-center gap-2 rounded-xl border border-[#D2BBA9] bg-navy-900 px-4 py-3 text-sm text-[#5E3425]">
           <CheckCircle2 className="h-4 w-4 shrink-0" aria-hidden="true" />
           Your email app should now be open with the message ready to send.
         </p>
