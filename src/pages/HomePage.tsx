@@ -6,6 +6,7 @@ import Experience from '@/components/sections/Experience';
 import Hero from '@/components/sections/Hero';
 import Projects from '@/components/sections/Projects';
 import Skills from '@/components/sections/Skills';
+import TestingExpertise from '@/components/sections/TestingExpertise';
 
 export default function HomePage() {
   return (
@@ -15,6 +16,7 @@ export default function HomePage() {
       <Experience />
       <Projects />
       <Skills />
+      <TestingExpertise />
       <Certifications />
       <Education />
       <Contact />

@@ -11,6 +11,7 @@ interface ButtonProps {
   icon?: LucideIcon;
   download?: boolean;
   external?: boolean;
+  disabled?: boolean;
   ariaLabel?: string;
   className?: string;
 }
@@ -20,9 +21,9 @@ const base =
 
 const variants: Record<Variant, string> = {
   primary:
-    'bg-electric-500 text-[#FFFEFC] shadow-sm shadow-[#2C2420]/10 hover:bg-electric-600',
+    'bg-electric-400 text-navy-950 shadow-sm shadow-black/20 hover:bg-electric-300',
   secondary:
-    'glass text-[#2C2420] hover:border-[#D2BBA9] hover:text-electric-500',
+    'glass text-slate-100 hover:border-electric-300/30 hover:text-electric-300',
 };
 
 export default function Button({
@@ -33,10 +34,11 @@ export default function Button({
   icon: Icon,
   download,
   external,
+  disabled = false,
   ariaLabel,
   className = '',
 }: ButtonProps) {
-  const classes = `${base} ${variants[variant]} ${className}`;
+  const classes = `${base} ${variants[variant]} ${disabled ? 'cursor-not-allowed opacity-45' : ''} ${className}`;
   const content = (
     <>
       {children}
@@ -61,7 +63,7 @@ export default function Button({
   }
 
   return (
-    <button type="button" onClick={onClick} className={classes} aria-label={ariaLabel}>
+    <button type="button" onClick={onClick} className={classes} aria-label={ariaLabel} disabled={disabled}>
       {content}
     </button>
   );

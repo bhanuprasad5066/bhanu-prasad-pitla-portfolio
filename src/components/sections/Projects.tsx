@@ -5,19 +5,18 @@ import { projects } from '@/data/portfolio';
 
 export default function Projects() {
   return (
-    <section id="projects" className="py-28">
+    <section id="projects" className="py-24 sm:py-28">
       <div className="mx-auto max-w-6xl px-6">
         <Reveal>
           <SectionHeading
-            eyebrow="Projects"
-            title="Featured work in AI, backend, and computer vision"
-            description="A selection of full-stack and machine learning systems I have designed and built."
+            eyebrow="Automation Projects"
+            title="Planned QA engineering initiatives"
+            description="Four portfolio project plans with their intended scope and architecture. Repositories and demos will be linked when they are available."
           />
         </Reveal>
-
-        <div className="grid gap-8 lg:grid-cols-2 xl:grid-cols-3">
+        <div className="grid gap-6 lg:grid-cols-2">
           {projects.map((project, index) => (
-            <Reveal key={project.title} delay={index * 0.08} className="h-full">
+            <Reveal key={project.title} delay={(index % 2) * 0.08} className="h-full">
               <ProjectCard project={project} index={index} />
             </Reveal>
           ))}

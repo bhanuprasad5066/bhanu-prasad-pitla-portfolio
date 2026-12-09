@@ -37,8 +37,8 @@ export default function Navbar() {
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${
         scrolled || open
-          ? 'border-b border-[#E5DED6] bg-navy-950/95 shadow-sm shadow-[#2C2420]/5'
-          : 'border-b border-[#E5DED6] bg-navy-950/95'
+          ? 'border-b border-white/10 bg-navy-950/95 shadow-lg shadow-black/20 backdrop-blur-xl'
+          : 'border-b border-white/[0.06] bg-navy-950/85 backdrop-blur-xl'
       }`}
     >
       <nav className="mx-auto flex h-20 max-w-6xl items-center justify-between px-6" aria-label="Primary">
@@ -47,7 +47,7 @@ export default function Navbar() {
           <span className="hidden text-sm font-medium text-slate-200 sm:block">{profile.name}</span>
         </a>
 
-        <ul className="hidden items-center justify-center gap-1 lg:flex lg:flex-1">
+        <ul className="hidden items-center justify-center gap-0.5 xl:flex xl:flex-1">
           {navItems.map((item) => {
             const isActive = activeId === item.href.slice(1);
             return (
@@ -56,14 +56,14 @@ export default function Navbar() {
                   href={item.href}
                   aria-current={isActive ? 'true' : undefined}
                   className={`relative rounded-full px-3 py-2 font-dm text-sm transition-colors duration-200 ${
-                    isActive ? 'text-electric-500' : 'text-slate-400 hover:text-[#2C2420]'
+                    isActive ? 'text-electric-300' : 'text-slate-400 hover:text-slate-100'
                   }`}
                 >
                   {item.label}
                   {isActive && (
                     <motion.span
                       layoutId="nav-indicator"
-                      className="absolute inset-x-3 -bottom-1 h-px rounded-full bg-electric-500"
+                      className="absolute inset-x-3 -bottom-1 h-px rounded-full bg-electric-300"
                       transition={{ type: 'spring', stiffness: 380, damping: 30 }}
                     />
                   )}
@@ -73,16 +73,16 @@ export default function Navbar() {
           })}
         </ul>
 
-        <div className="hidden lg:block">
-          <Button href="#contact" className="px-5 py-2.5">
-            Hire Me
+        <div className="hidden xl:block">
+          <Button href="#contact" className="px-4 py-2.5">
+            Let&apos;s Connect
           </Button>
         </div>
 
         <button
           type="button"
           onClick={() => setOpen((value) => !value)}
-          className="glass flex h-11 w-11 items-center justify-center rounded-xl text-[#2C2420] lg:hidden"
+          className="glass flex h-11 w-11 items-center justify-center rounded-xl text-slate-100 xl:hidden"
           aria-expanded={open}
           aria-controls="mobile-menu"
           aria-label={open ? 'Close menu' : 'Open menu'}
@@ -99,7 +99,7 @@ export default function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -12 }}
             transition={{ duration: 0.25, ease: 'easeOut' }}
-            className="border-t border-[#E5DED6] bg-navy-950 lg:hidden"
+            className="border-t border-white/10 bg-navy-950 xl:hidden"
           >
             <ul className="mx-auto flex max-w-6xl flex-col gap-1 px-6 py-4">
               {navItems.map((item) => {
@@ -113,7 +113,7 @@ export default function Navbar() {
                       className={`block rounded-xl px-4 py-3 text-base transition-colors duration-200 ${
                         isActive
                           ? 'bg-navy-900 text-electric-500'
-                          : 'text-slate-300 hover:bg-navy-900 hover:text-[#2C2420]'
+                          : 'text-slate-300 hover:bg-navy-900 hover:text-slate-100'
                       }`}
                     >
                       {item.label}
@@ -125,9 +125,9 @@ export default function Navbar() {
                 <a
                   href="#contact"
                   onClick={closeMenu}
-                  className="mt-2 block rounded-lg bg-electric-500 px-4 py-3 text-center font-dm text-sm font-medium text-[#FFFEFC] transition-colors hover:bg-electric-600"
+                  className="mt-2 block rounded-lg bg-electric-500 px-4 py-3 text-center font-dm text-sm font-medium text-navy-950 transition-colors hover:bg-electric-400"
                 >
-                  Hire Me
+                  Let&apos;s Connect
                 </a>
               </li>
             </ul>

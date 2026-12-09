@@ -12,23 +12,42 @@ export interface ExperienceItem {
   role: string;
   company: string;
   period: string;
+  location?: string;
+  program?: string;
   responsibilities: string[];
 }
+
+export type ProjectStatus = 'Planned' | 'In Progress' | 'Complete';
 
 export interface Project {
   title: string;
   subtitle: string;
   description: string;
+  domain: string;
+  application: string;
+  repository: string;
+  status: ProjectStatus;
+  visual: 'banking' | 'commerce' | 'hrms' | 'erp';
   technologies: string[];
-  features: string[];
+  testingScope: string[];
+  capabilities: string[];
+  architectureHighlights: string[];
   github?: string;
   demo?: string;
 }
 
 export interface SkillGroup {
   title: string;
-  icon: 'code' | 'brain' | 'server' | 'layout' | 'database' | 'cloud' | 'test';
+  icon: 'code' | 'ui' | 'api' | 'database' | 'tools' | 'cicd' | 'testing';
+  maturity: string;
   skills: string[];
+}
+
+export interface TestingArea {
+  title: string;
+  status: 'Hands-on experience' | 'Currently developing';
+  icon: 'manual' | 'ui' | 'api' | 'database' | 'bdd' | 'browser' | 'regression' | 'cicd' | 'performance' | 'accessibility';
+  context: string;
 }
 
 export interface Certification {
