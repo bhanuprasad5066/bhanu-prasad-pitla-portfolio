@@ -35,6 +35,13 @@ export default function Experience() {
                       {item.location && <p className="flex items-center gap-2"><MapPin className="h-4 w-4 text-slate-500" aria-hidden="true" />{item.location}</p>}
                     </div>
                   </div>
+                  {item.focusAreas && (
+                    <ul aria-label={`${item.company} testing areas`} className="mt-5 flex flex-wrap gap-2">
+                      {item.focusAreas.map((area) => (
+                        <li key={area} className="rounded-md border border-[#E5DED6] bg-navy-900 px-2.5 py-1.5 text-xs text-slate-300">{area}</li>
+                      ))}
+                    </ul>
+                  )}
                   <ul className="mt-6 space-y-3">
                     {item.responsibilities.map((task) => (
                       <li key={task} className="flex gap-3 text-sm leading-relaxed text-slate-300">

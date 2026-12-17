@@ -39,7 +39,6 @@ export default function Skills() {
                     </span>
                     <div>
                       <h3 className="text-base font-semibold text-slate-100">{group.title}</h3>
-                      <p className="mt-1 text-xs leading-relaxed text-slate-500">{group.maturity}</p>
                     </div>
                   </div>
                   <ul className="flex flex-wrap gap-2">

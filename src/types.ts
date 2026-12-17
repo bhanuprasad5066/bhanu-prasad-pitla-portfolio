@@ -15,9 +15,16 @@ export interface ExperienceItem {
   location?: string;
   program?: string;
   responsibilities: string[];
+  focusAreas?: string[];
 }
 
-export type ProjectStatus = 'Planned' | 'In Progress' | 'Complete';
+export type ProjectStatus = 'Complete' | 'Coming Soon';
+
+export interface ProjectMetric {
+  label: string;
+  value: string;
+  note?: string;
+}
 
 export interface Project {
   title: string;
@@ -29,9 +36,9 @@ export interface Project {
   status: ProjectStatus;
   visual: 'banking' | 'commerce' | 'hrms' | 'erp';
   technologies: string[];
-  testingScope: string[];
   capabilities: string[];
   architectureHighlights: string[];
+  metrics?: ProjectMetric[];
   github?: string;
   demo?: string;
 }
@@ -39,7 +46,6 @@ export interface Project {
 export interface SkillGroup {
   title: string;
   icon: 'code' | 'ui' | 'api' | 'database' | 'tools' | 'cicd' | 'testing';
-  maturity: string;
   skills: string[];
 }
 

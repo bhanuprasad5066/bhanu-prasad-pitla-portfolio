@@ -129,13 +129,6 @@ export default function Hero() {
                   </span>
                 )}
               </div>
-              <div className="absolute bottom-5 left-5 right-5 flex items-center justify-between rounded-xl border border-[#E5DED6] bg-[#FFFEFC]/90 px-4 py-3 backdrop-blur-md">
-                <div>
-                  <p className="text-sm font-semibold text-slate-100">Quality in every release</p>
-                  <p className="mt-0.5 text-xs text-slate-400">Manual QA · Automation · API validation</p>
-                </div>
-                <span className="h-2.5 w-2.5 rounded-full bg-electric-300 shadow-[0_0_14px_rgba(217,154,80,0.55)]" aria-hidden="true" />
-              </div>
             </div>
           </div>
         </motion.div>
